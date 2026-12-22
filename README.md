@@ -1,2 +1,1 @@
-# git-practice
-git practice
+i am using this file for my practice
